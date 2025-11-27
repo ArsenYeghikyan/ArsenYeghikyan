@@ -1,0 +1,35 @@
+@LangTutor.Api_HostAddress = http://localhost:5148
+
+### GET all homework
+GET {{LangTutor.Api_HostAddress}}/homework
+Accept: application/json
+
+### GET homework by ID
+GET {{LangTutor.Api_HostAddress}}/homework/{{homeworkId}}
+Accept: application/json
+
+### CREATE homework
+POST {{LangTutor.Api_HostAddress}}/homework
+Content-Type: application/json
+
+{
+  "title": "Complete the history essay",
+  "description": "Write a 500-word essay on the Roman Empire.",
+  "dueDate": "2023-12-31T23:59:59"
+}
+
+### UPDATE homework
+@homeworkId =
+PUT {{LangTutor.Api_HostAddress}}/homework/{{homeworkId}}
+Content-Type: application/json
+
+{
+  "id": "{{homeworkId}}",
+  "title": "Complete the history essay (updated)",
+  "description": "Write a 1000-word essay on the Roman Empire.",
+  "dueDate": "2024-01-15T23:59:59"
+}
+
+### DELETE homework
+DELETE {{LangTutor.Api_HostAddress}}/homework/{{homeworkId}}
+Accept: application/json
