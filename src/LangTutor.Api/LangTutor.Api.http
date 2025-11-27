@@ -1,0 +1,12 @@
+@LangTutor.Api_HostAddress = http://localhost:5148
+
+### CREATE homework
+POST {{LangTutor.Api_HostAddress}}/api/homework
+Content-Type: application/json
+
+{
+  "teacherId": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+  "assignedStudentId": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+  "title": "Complete the history essay",
+  "dueUtc": "2023-12-31T23:59:59"
+}
